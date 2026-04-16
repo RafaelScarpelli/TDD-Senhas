@@ -10,4 +10,8 @@ describe('Validação de senha', () => {
         expect(validatePassword('ab1!xyzw')).toBe(false);
     });
 
+    test('deve rejeitar senha sem letra minúscula', () => {
+        expect(validatePassword('AB1!XYZW')).toBe(false);
+    });
+
 });
