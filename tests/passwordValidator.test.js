@@ -22,4 +22,8 @@ describe('Validação de senha', () => {
         expect(validatePassword('Ab1xxxyw')).toBe(false);
     });
 
+    test('deve rejeitar senha com espaço em branco', () => {
+        expect(validatePassword('Ab1! xyz')).toBe(false);
+    });
+
 });
