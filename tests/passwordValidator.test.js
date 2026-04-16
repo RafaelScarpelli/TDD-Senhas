@@ -18,4 +18,8 @@ describe('Validação de senha', () => {
         expect(validatePassword('Ab!!xyzw')).toBe(false);
     });
 
+    test('deve rejeitar senha sem caractere especial', () => {
+        expect(validatePassword('Ab1xxxyw')).toBe(false);
+    });
+
 });
