@@ -1,8 +1,9 @@
 const MIN_LENGTH = 8;
+const HAS_UPPERCASE = /[A-Z]/;
 
 function validatePassword(password) {
     if (password.length < MIN_LENGTH) return false;
-    if (!/[A-Z]/.test(password)) return false;
+    if (!HAS_UPPERCASE.test(password)) return false;
     return true;
 }
 
