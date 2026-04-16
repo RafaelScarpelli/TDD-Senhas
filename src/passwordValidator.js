@@ -6,6 +6,7 @@ function validatePassword(password) {
     if (password.length < MIN_LENGTH) return false;
     if (!HAS_UPPERCASE.test(password)) return false;
     if (!HAS_LOWERCASE.test(password)) return false;
+    if (!/[0-9]/.test(password)) return false;
     return true;
 }
 
