@@ -26,4 +26,8 @@ describe('Validação de senha', () => {
         expect(validatePassword('Ab1! xyz')).toBe(false);
     });
 
+    test('deve aceitar senha que atende todos os critérios', () => {
+        expect(validatePassword('Senha@123')).toBe(true);
+    });
+
 });
