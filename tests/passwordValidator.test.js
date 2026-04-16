@@ -14,4 +14,8 @@ describe('Validação de senha', () => {
         expect(validatePassword('AB1!XYZW')).toBe(false);
     });
 
+    test('deve rejeitar senha sem número', () => {
+        expect(validatePassword('Ab!!xyzw')).toBe(false);
+    });
+
 });
