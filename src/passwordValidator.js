@@ -8,6 +8,7 @@ function validatePassword(password) {
     if (!HAS_UPPERCASE.test(password)) return false;
     if (!HAS_LOWERCASE.test(password)) return false;
     if (!HAS_NUMBER.test(password)) return false;
+    if (!/[!@#$%^&*]/.test(password)) return false;
     return true;
 }
 
